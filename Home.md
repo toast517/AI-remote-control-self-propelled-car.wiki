@@ -1,4 +1,4 @@
-#**Product Definition(AI 家電)**
+# **Product Definition(AI 家電)**
 
 1.Smart Control
 
@@ -10,7 +10,7 @@
 
 5.Smart Connectivity and Interactivity
 
-##**AI Voice Assistant device**
+## **AI Voice Assistant device**
 
 1.Voice Recognition
 
@@ -23,7 +23,7 @@
 5.Personalization
 
 
-###**Application**
+### **Application**
 
 1.AI refrigerator
 
